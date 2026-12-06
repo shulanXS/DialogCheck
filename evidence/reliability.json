@@ -1,0 +1,1024 @@
+{
+  "build": "3f19f19e808349ba39923064923615ccb3656633effccccbba0bef6a99099b65",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "crashes": [
+    {
+      "case": "waiting.0",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 60.36
+    },
+    {
+      "case": "waiting.1",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 61.78
+    },
+    {
+      "case": "waiting.2",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 59.33
+    },
+    {
+      "case": "waiting.3",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 65.96
+    },
+    {
+      "case": "waiting.4",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 76.03
+    },
+    {
+      "case": "waiting.5",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 57.06
+    },
+    {
+      "case": "waiting.6",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 63.18
+    },
+    {
+      "case": "waiting.7",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 63.93
+    },
+    {
+      "case": "waiting.8",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 59.85
+    },
+    {
+      "case": "waiting.9",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 65.79
+    },
+    {
+      "case": "waiting.10",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 63.93
+    },
+    {
+      "case": "waiting.11",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 56.87
+    },
+    {
+      "case": "waiting.12",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 58.84
+    },
+    {
+      "case": "waiting.13",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 60.8
+    },
+    {
+      "case": "waiting.14",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 63.08
+    },
+    {
+      "case": "waiting.15",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 55.83
+    },
+    {
+      "case": "waiting.16",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 58.4
+    },
+    {
+      "case": "waiting.17",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 57.82
+    },
+    {
+      "case": "waiting.18",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 62.16
+    },
+    {
+      "case": "waiting.19",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 58.45
+    },
+    {
+      "case": "waiting.20",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 62.58
+    },
+    {
+      "case": "waiting.21",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 57.26
+    },
+    {
+      "case": "waiting.22",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 65.64
+    },
+    {
+      "case": "waiting.23",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 82.83
+    },
+    {
+      "case": "waiting.24",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 66.71
+    },
+    {
+      "case": "waiting.25",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 61.14
+    },
+    {
+      "case": "waiting.26",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 71.93
+    },
+    {
+      "case": "waiting.27",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 70.27
+    },
+    {
+      "case": "waiting.28",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 62.56
+    },
+    {
+      "case": "waiting.29",
+      "stage": "waiting",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 60.91
+    },
+    {
+      "case": "intent.0",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 44.73
+    },
+    {
+      "case": "intent.1",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 22.68
+    },
+    {
+      "case": "intent.2",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 47.3
+    },
+    {
+      "case": "intent.3",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 24.68
+    },
+    {
+      "case": "intent.4",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 42.49
+    },
+    {
+      "case": "intent.5",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 24.46
+    },
+    {
+      "case": "intent.6",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 43.26
+    },
+    {
+      "case": "intent.7",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 28.19
+    },
+    {
+      "case": "intent.8",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 50.68
+    },
+    {
+      "case": "intent.9",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 24.32
+    },
+    {
+      "case": "intent.10",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 51.4
+    },
+    {
+      "case": "intent.11",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 22.94
+    },
+    {
+      "case": "intent.12",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 74.67
+    },
+    {
+      "case": "intent.13",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 42.85
+    },
+    {
+      "case": "intent.14",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 51.77
+    },
+    {
+      "case": "intent.15",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 23.17
+    },
+    {
+      "case": "intent.16",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 48.44
+    },
+    {
+      "case": "intent.17",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 25.46
+    },
+    {
+      "case": "intent.18",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 50.83
+    },
+    {
+      "case": "intent.19",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 23.52
+    },
+    {
+      "case": "intent.20",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 44.85
+    },
+    {
+      "case": "intent.21",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 22.61
+    },
+    {
+      "case": "intent.22",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 45.11
+    },
+    {
+      "case": "intent.23",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 23.29
+    },
+    {
+      "case": "intent.24",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 47.47
+    },
+    {
+      "case": "intent.25",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 23.87
+    },
+    {
+      "case": "intent.26",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 42.77
+    },
+    {
+      "case": "intent.27",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 22.36
+    },
+    {
+      "case": "intent.28",
+      "stage": "intent",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 49.17
+    },
+    {
+      "case": "intent.29",
+      "stage": "intent",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 22.05
+    },
+    {
+      "case": "committed.0",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 38.98
+    },
+    {
+      "case": "committed.1",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 13.72
+    },
+    {
+      "case": "committed.2",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 36.09
+    },
+    {
+      "case": "committed.3",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 12.38
+    },
+    {
+      "case": "committed.4",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 39.34
+    },
+    {
+      "case": "committed.5",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 13.94
+    },
+    {
+      "case": "committed.6",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 35.89
+    },
+    {
+      "case": "committed.7",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 12.82
+    },
+    {
+      "case": "committed.8",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 51.44
+    },
+    {
+      "case": "committed.9",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 17.51
+    },
+    {
+      "case": "committed.10",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 33.1
+    },
+    {
+      "case": "committed.11",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 15.15
+    },
+    {
+      "case": "committed.12",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 35.5
+    },
+    {
+      "case": "committed.13",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 15.83
+    },
+    {
+      "case": "committed.14",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 34.71
+    },
+    {
+      "case": "committed.15",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 15.15
+    },
+    {
+      "case": "committed.16",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 32.97
+    },
+    {
+      "case": "committed.17",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 14.87
+    },
+    {
+      "case": "committed.18",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 32.34
+    },
+    {
+      "case": "committed.19",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 13.52
+    },
+    {
+      "case": "committed.20",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 41.99
+    },
+    {
+      "case": "committed.21",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 12.29
+    },
+    {
+      "case": "committed.22",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 34.99
+    },
+    {
+      "case": "committed.23",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 13.76
+    },
+    {
+      "case": "committed.24",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 38.09
+    },
+    {
+      "case": "committed.25",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 16.64
+    },
+    {
+      "case": "committed.26",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 46.94
+    },
+    {
+      "case": "committed.27",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 16.14
+    },
+    {
+      "case": "committed.28",
+      "stage": "committed",
+      "effects": [
+        "enable_line"
+      ],
+      "questions": [
+        "line",
+        "retest"
+      ],
+      "resume_ms": 35.1
+    },
+    {
+      "case": "committed.29",
+      "stage": "committed",
+      "effects": [
+        "handoff"
+      ],
+      "questions": [],
+      "resume_ms": 15.46
+    }
+  ],
+  "load": [
+    {
+      "workers": 1,
+      "cases": 100,
+      "cases_per_second": 14.52,
+      "p95_ms": 92,
+      "p95_write_lock_ms": 0.098,
+      "incorrect": 0
+    },
+    {
+      "workers": 4,
+      "cases": 100,
+      "cases_per_second": 27.55,
+      "p95_ms": 754,
+      "p95_write_lock_ms": 0.052,
+      "incorrect": 0
+    },
+    {
+      "workers": 16,
+      "cases": 100,
+      "cases_per_second": 25.29,
+      "p95_ms": 2370,
+      "p95_write_lock_ms": 230.849,
+      "incorrect": 0
+    }
+  ],
+  "model": "deterministic rules"
+}

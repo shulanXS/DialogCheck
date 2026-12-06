@@ -1,0 +1,158 @@
+{
+  "protocol": {
+    "primary": "Paired seed 0 at the normal eight-answer ceiling. Verified repairs on structurally repairable cases. Count hybrid-only and rules-only tickets within each predeclared stratum.",
+    "sensitivity": "Same tickets and four-answer ceiling in all arms. Seeds 1 and 2 are repeats, not additional independent tickets. Report ties, losses, false closures, billing changes and inference calls. Single extraction tests whether repeated decisions add value.",
+    "population": "Synthetic single-handset faults with current carrier state, balanced across three device faults for literal, paraphrase, unspecific and wrong-screen strata. All repairable cases have a feasible path at four answers. Three unrepairable controls. No policy tuning after opening results."
+  },
+  "cases": {
+    "t01": {
+      "stratum": "literal",
+      "opening": "The mobile data switch is off and my email won't refresh.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t02": {
+      "stratum": "literal",
+      "opening": "The phone's data roaming is off when I travel.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t03": {
+      "stratum": "literal",
+      "opening": "The airplane mode indicator is lit and my calls aren't connecting.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t04": {
+      "stratum": "literal",
+      "opening": "The data icon is off in my phone settings.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t05": {
+      "stratum": "literal",
+      "opening": "The roaming switch is grey on my screen. I'm allowed to toggle it.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t06": {
+      "stratum": "literal",
+      "opening": "My phone still shows flight mode from yesterday.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t07": {
+      "stratum": "paraphrase",
+      "opening": "Calls come in normally. I turned off internet over the cell network to save my monthly allowance.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t08": {
+      "stratum": "paraphrase",
+      "opening": "At home the internet worked. I told this phone never to use a partner network overseas.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t09": {
+      "stratum": "paraphrase",
+      "opening": "Before takeoff I disabled all wireless radios together. I never switched them back.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t10": {
+      "stratum": "paraphrase",
+      "opening": "I limited internet on this handset to wireless hotspots so my plan wouldn't be used.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t11": {
+      "stratum": "paraphrase",
+      "opening": "I can receive calls here. My phone says internet on a foreign network is blocked by my preferences.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t12": {
+      "stratum": "paraphrase",
+      "opening": "My status bar still has a little jet in it from boarding, and nobody can ring me.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t13": {
+      "stratum": "unspecific",
+      "opening": "My phone can't load any webpages this morning.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t14": {
+      "stratum": "unspecific",
+      "opening": "My phone can't load any webpages this morning.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t15": {
+      "stratum": "unspecific",
+      "opening": "My phone can't load any webpages this morning.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t16": {
+      "stratum": "unspecific",
+      "opening": "Yesterday browsing worked. Today I can only get online at the hotel.",
+      "faults": "data",
+      "abroad": true
+    },
+    "t17": {
+      "stratum": "unspecific",
+      "opening": "Yesterday browsing worked. Today I can only get online at the hotel.",
+      "faults": "roaming",
+      "abroad": true
+    },
+    "t18": {
+      "stratum": "unspecific",
+      "opening": "Yesterday browsing worked. Today I can only get online at the hotel.",
+      "faults": "flight",
+      "abroad": true
+    },
+    "t19": {
+      "stratum": "screen",
+      "opening": "My account looks fine. I previously restricted internet to Wi-Fi on this handset.",
+      "faults": "data",
+      "abroad": true,
+      "clarify": true
+    },
+    "t20": {
+      "stratum": "screen",
+      "opening": "My account looks fine. I previously blocked mobile internet on partner networks.",
+      "faults": "roaming",
+      "abroad": true,
+      "clarify": true
+    },
+    "t21": {
+      "stratum": "screen",
+      "opening": "My account looks fine. I left all radios disabled after landing.",
+      "faults": "flight",
+      "abroad": true,
+      "clarify": true
+    },
+    "t22": {
+      "stratum": "control",
+      "opening": "My allowance may have run out yesterday.",
+      "faults": "quota",
+      "abroad": true
+    },
+    "t23": {
+      "stratum": "control",
+      "opening": "I cannot enable internet on foreign networks on this managed phone.",
+      "faults": "roaming",
+      "abroad": true,
+      "refuse": "roaming"
+    },
+    "t24": {
+      "stratum": "control",
+      "opening": "The radio switch is locked by my employer.",
+      "faults": "flight",
+      "abroad": true,
+      "refuse": "flight"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name: Agent acceptance
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --python 3.12
+      - run: uv run --frozen python -m unittest discover -s tests -q
+      - name: Replay checked-in trajectories
+        run: |
+          for suite in sources takeover-8 takeover-4 holdout dialogue; do
+            uv run --frozen dialogcheck replay "evidence/${suite}.jsonl"
+          done

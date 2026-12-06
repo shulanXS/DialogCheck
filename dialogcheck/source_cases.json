@@ -1,0 +1,10 @@
+{
+  "s01": {"opening": "Only hotel Wi-Fi works after I arrived.", "abroad": true, "faults": "line", "carrier_cached": false},
+  "s02": {"opening": "Only hotel Wi-Fi works after I arrived.", "abroad": true, "faults": "roaming", "carrier_cached": false},
+  "s03": {"opening": "Only hotel Wi-Fi works after I arrived.", "abroad": true, "faults": "roaming", "carrier_cached": true},
+  "s04": {"opening": "My account shows service. I haven't found the matching phone setting.", "abroad": true, "faults": "line data", "carrier_cached": false, "clarify": true},
+  "s05": {"opening": "The data icon is off. Pages won't load.", "faults": "data", "carrier_cached": false},
+  "s06": {"opening": "My account shows service. I haven't found the matching phone setting.", "abroad": true, "faults": "quota", "carrier_cached": false},
+  "s07": {"opening": "I can see a plane icon on my work phone.", "faults": "flight", "refuse": "flight", "carrier_cached": false},
+  "s08": {"opening": "Pages failed earlier. Can we check again?", "faults": "", "carrier_cached": false}
+}
